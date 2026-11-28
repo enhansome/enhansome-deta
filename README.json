@@ -914,11 +914,11 @@
             "id": 70107786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:30:31Z",
-            "open_issues": 4161,
+            "last_commit": "2026-11-28T18:13:11Z",
+            "open_issues": 4155,
             "owner": "vercel",
             "repo": "next.js",
-            "stars": 143767,
+            "stars": 143752,
             "topics": [
               "blog",
               "browser",
@@ -954,7 +954,7 @@
             "open_issues": 0,
             "owner": "nalgeon",
             "repo": "sqlime",
-            "stars": 1070,
+            "stars": 1071,
             "topics": [
               "fiddle",
               "playground",
@@ -981,7 +981,7 @@
             "open_issues": 4,
             "owner": "WebCrateApp",
             "repo": "webcrate",
-            "stars": 749,
+            "stars": 747,
             "topics": [
               "bookmarks",
               "bookmarks-manager",
@@ -1098,7 +1098,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:13.758Z",
+    "last_updated": "2026-11-28T22:47:09.027Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Deta Stuff",
@@ -1110,7 +1110,7 @@
       "open_issues": 3,
       "owner": "deta",
       "repo": "awesome-deta",
-      "stars": 138,
+      "stars": 137,
       "topics": [
         "awesome",
         "awesome-list",
