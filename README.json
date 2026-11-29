@@ -642,7 +642,7 @@
                 "id": 462357169,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T01:38:05Z",
+                "last_commit": "2026-11-29T22:22:22Z",
                 "open_issues": 15,
                 "owner": "walinejs",
                 "repo": "dittorm",
@@ -914,11 +914,11 @@
             "id": 70107786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:13:11Z",
+            "last_commit": "2026-11-29T20:02:30Z",
             "open_issues": 4155,
             "owner": "vercel",
             "repo": "next.js",
-            "stars": 143752,
+            "stars": 143839,
             "topics": [
               "blog",
               "browser",
@@ -1098,7 +1098,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:47:09.027Z",
+    "last_updated": "2026-11-29T23:07:22.772Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Deta Stuff",
