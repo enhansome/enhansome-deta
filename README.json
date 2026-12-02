@@ -914,11 +914,11 @@
             "id": 70107786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T07:35:10Z",
-            "open_issues": 4154,
+            "last_commit": "2026-12-02T14:23:58Z",
+            "open_issues": 4162,
             "owner": "vercel",
             "repo": "next.js",
-            "stars": 143869,
+            "stars": 143917,
             "topics": [
               "blog",
               "browser",
@@ -1098,7 +1098,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:42:41.925Z",
+    "last_updated": "2026-12-02T14:25:57.468Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Deta Stuff",
@@ -1110,7 +1110,7 @@
       "open_issues": 3,
       "owner": "deta",
       "repo": "awesome-deta",
-      "stars": 137,
+      "stars": 138,
       "topics": [
         "awesome",
         "awesome-list",
